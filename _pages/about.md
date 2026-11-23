@@ -9,9 +9,7 @@ redirect_from:
 ---
 
 
-I am an associate professor in the School of Cryptology, University of Chinese Academy of Sciences (UCAS). Please visit my [UCAS website](https://people.ucas.ac.cn/~zhengfangyu) for more information.
-
-I currently have no available Ph.D. student positions.
+I am an associate professor in the School of Cryptology, University of Chinese Academy of Sciences (UCAS). Please visit my [UCAS website](https://people.ucas.ac.cn/~zhengfangyu) for more information. (All my Ph.D. positions for Fall 2027 have been filled.)
 
 I received Bachelor’s degree from the University of Science and Technology of China (USTC) and received Ph.D. from the University of Chinese Academy of Sciences (UCAS).
 
