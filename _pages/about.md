@@ -11,6 +11,8 @@ redirect_from:
 
 I am an associate professor in the School of Cryptology, University of Chinese Academy of Sciences (UCAS). Please visit my [UCAS website](https://people.ucas.ac.cn/~zhengfangyu) for more information.
 
+I currently have no available Ph.D. student positions.
+
 I received Bachelor’s degree from the University of Science and Technology of China (USTC) and received Ph.D. from the University of Chinese Academy of Sciences (UCAS).
 
 My research interests lie in the general area of cryptography and security, particularly in applied cryptography, cryptographic engineering, cryptographic testing and evaluation, as well as high-performance cryptographic computing. My publications include CCS, ISCA, HPCA, ASIACRYPT, CHES, ACSAC, ESORICS, IPDPS, ICPP, TIFS, TC, TPDS, etc.
