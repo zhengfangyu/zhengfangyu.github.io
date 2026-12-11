@@ -23,6 +23,7 @@ My job focuses on **applying cryptography in reality**. Parts of my achievements
 
 Selected Publications (\* denotes the corresponding author.)
 ======
+1. **[Conf-USENIXSecurity2027]** Kai Sun, **Fangyu Zheng** *, Yi Bian, Tian Zhou, Jiankuo Dong, Lili Gao, Guang Fan, Yuewu Wang, Jingqiang Lin and Jiwu Jing, “Bridging the Parallelism Gap: DPU-Enabled GPU Acceleration for Post-Quantum Cryptographic Services”, USENIX Security Symposium (USENIX Security), 2027, accepted to appear.
 1. **[Conf-HPCA2027]** Yijing Ning, Jiankuo Dong *, Tian Zhou, **Fangyu Zheng**, Guang Fan, Mingzhe Zhang and Jingqiang Lin, “FORGE: FAFFT-Optimized Ring Arithmetic for GPU Execution of HQC and BIKE”, IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2027, accepted to appear.
 1. **[Jour-TIFS2026]** Yi Bian, **Fangyu Zheng** *, Jiankuo Dong, Yuewu Wang, Jingqiang Lin and Jiwu Jing, “F-STORM: Spinning NTT-unfriendly Lattices on Tensor Cores via Negacyclic Tensorization”, IEEE Transactions on Information Forensics and Security (TIFS), 2026, vol. 21, pp. 10151-10166, [doi: 10.1109/TIFS.2026.3750740](https://ieeexplore.ieee.org/document/11775923/).
 1. **[Conf-CHES2026]** Yanren Chen, **Fangyu Zheng** *, Guang Fan, Jiankuo Dong, Wenxu Tang, Tian Zhou, Jingqiang Lin and Jiwu Jing, “BOLT-FHE: An Efficient Unified Framework for GPU-based TFHE Bootstrapping via On-Chip Local Tiling Strategies”, 28th International Conference on Cryptographic Hardware and Embedded Systems (CHES), 2026. [PDF](/assets/papers/CHES2026.pdf) <a class="publication-resource-link" href="https://eprint.iacr.org/2026/2356">ePrint</a> <a class="publication-resource-link" href="https://github.com/Leafxiaotong/BOLT-FHE">Code</a>
@@ -140,6 +141,20 @@ Featured Research
 </style>
 
 <div class="featured-research-list">
+  <article class="featured-research-card" id="degap">
+    <div class="featured-research-media">
+      <div class="featured-research-figure">
+        <img src="/assets/images/research/usenix2027-degap.png" alt="DeGAP architecture: a DPU routes individual requests into GPU memory, where a scheduler groups them for execution.">
+      </div>
+    </div>
+    <div class="featured-research-copy">
+      <h3>Bridging the Parallelism Gap: DPU-Enabled GPU Acceleration for Post-Quantum Cryptographic Services</h3>
+      <p class="featured-research-authors">Kai Sun, Fangyu Zheng *, Yi Bian, Tian Zhou, Jiankuo Dong, Lili Gao, Guang Fan, Yuewu Wang, Jingqiang Lin, Jiwu Jing</p>
+      <p><strong>Abstract:</strong> Online services receive one cryptographic request at a time, but GPUs work most efficiently on batches. DeGAP uses a data processing unit (DPU) to deliver individual requests directly to GPU memory. A persistent GPU scheduler groups them just before execution, so applications can use ML-KEM and ML-DSA without batching requests themselves. In OPAQUE authentication tests, DeGAP needed only 32–64 concurrent connections to reach 99% of peak throughput, compared with 256–1,536 for the CPU-centric design.</p>
+      <p class="featured-research-venue">USENIX Security 2027, accepted to appear.</p>
+    </div>
+  </article>
+
   <article class="featured-research-card">
     <div class="featured-research-media">
       <div class="featured-research-figure">
