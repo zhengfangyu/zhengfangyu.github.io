@@ -34,7 +34,7 @@ Graduated Students
 Current Students
 ------
 1. Wenxu Tang (Ph.D. candidate): CCS 2024 <span class="item-cn-name"><em>唐文煦</em></span>
-1. Kai Sun (Ph.D. candidate) <span class="item-cn-name"><em>孙凯</em></span>
+1. Kai Sun (Ph.D. candidate): USENIX Security 2027 <span class="item-cn-name"><em>孙凯</em></span>
 1. Xuegang Yang (Ph.D. candidate) <span class="item-cn-name"><em>杨学刚</em></span>
 1. Zhuoyu Xie (Ph.D. candidate) <span class="item-cn-name"><em>谢卓宇</em></span>
 1. Haocheng Huang (Master candidate) <span class="item-cn-name"><em>黄浩宸</em></span>
