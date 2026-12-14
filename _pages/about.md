@@ -20,6 +20,9 @@ My job focuses on **applying cryptography in reality**. Parts of my achievements
 * Secure and fast software cryptographic implementations (numerous publications and implementations).
 * Cryptography evaluation methods (2 fundamental standards, i.e., GB/T 37092 and GB/T 39786).
 
+**EAI SecureComm 2027: Call for TPC Nominations**<br>
+In anticipation of a potentially high volume of submissions, we welcome self-nominations and nominations of colleagues for the EAI SecureComm 2027 Technical Program Committee. Please [submit your nomination using this form](https://docs.google.com/forms/d/e/1FAIpQLScg--fXBmZAS7D3FvHIAFrrTSJFg1tk4v5zn4zIvjhNaAEd5g/viewform?usp=publish-editor) by **January 15, 2027**.
+{: #securecomm-2027 .notice--info}
 
 Selected Publications (\* denotes the corresponding author.)
 ======
