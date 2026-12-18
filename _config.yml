@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "zhengfangyu.github.io"
 title_separator          : "-"
 name                     : &name "Zheng, Fangyu"
-description              : &description "personal description"
+description              : &description "Zheng Fangyu's research, publications, and academic service in applied cryptography and cryptographic engineering at the University of Chinese Academy of Sciences."
 url                      : https://zhengfangyu.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "zhengfangyu/zhengfangyu.github.io"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Zheng Fangyu (郑昉昱)"
   avatar           : "zhengfangyu_potrait.jpg"
-  bio              : "Cryptography and GPU"
+  bio              : "Cryptography and GPU computing"
   location         : #"Beijing, China"
   employer         :
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
